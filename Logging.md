@@ -9,4 +9,7 @@ Whenever a user sends a mass-ping on the server through the `@everyone` or `@her
 Whenever a user is kicked, banned, leaves, or is removed in some other fashion, Raava will log their Discord username + discriminator, and a timestamp of when they were removed in the file `leaveLog.txt`.
 
 ### Message Deletion Logging
-Whenever a message is deleted inside a server, Raava will log the message author's Discord username + discriminator, time of their message, channel the message was sent to, and a timestamp of when the message was deleted in the file `msgDeleteLog.txt` 
+Whenever a message is deleted inside a server, Raava will log the message author's Discord username + discriminator, time of their message, channel the message was sent to, and a timestamp of when the message was deleted in the file `msgDeleteLog.txt`.
+
+### Message Edit Logging
+Whenever a message is edited inside a server, Raava will log the message author's Discord username + discriminator, channel the message was sent to, the content of the message before and after it was edited, and a timestamp of when the message was edited in the file `msgEditLog.txt`. **NOTE:** Message edit events will only be logged if the edited message was sent after Raava was brought online (Raava was connected to the Discord client before the message was sent).
