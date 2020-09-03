@@ -34,4 +34,8 @@ Logs can also be accessed from the Discord client using the `printlog` command. 
 
 The second argument is optional, and corresponds to how many log entries you wish to view. `printlog` will print the first *X* log entries -- with *X* corresponding to the integer sent in as the second argument -- of the log specified in the previous argument. If the input integer for this argument is either left blank or greater than the amount of entries present in the specified log, the entire log will be printed.
 
-An example of a successful execution of this command in a Discord text channel would be: `+printlog everyone 3`, which would print the first three entries of the \@everyone/\@here log.
+An example of a successful execution of this command in a Discord text channel would be: 
+
+```+printlog everyone 3```
+
+This would print the first three entries of the \@everyone/\@here log to the text channel where the command was invoked.
